@@ -1,0 +1,1019 @@
+{
+  "source": "Miniclip official 8 Ball Pool cue catalogue and official Cue Stats support article",
+  "source_urls": [
+    "https://www.miniclip.com/pages/minigames/8ballpool/",
+    "https://8ballpool.com/news/pro-tips-cue-stats",
+    "https://support.miniclip.com/hc/en-us/articles/115015644088-Victory-Cues-8-Ball-Pool"
+  ],
+  "note": "Tên cơ được thu thập từ danh mục Miniclip. Stat không được điền bừa: mỗi cơ có Force/Aim/Spin/Time thay đổi theo cấp nâng cấp. Các giá trị stat cần được đọc từ ảnh hoặc xác nhận trong game.",
+  "cues": [
+    {
+      "name": "8BP Anniversary Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Abyssal Kraken Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Aim Ruler Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Alien Tournament Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Ancient Sphynx Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Anubis Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Apex Colossus Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Arcade Combo Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Archon Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Bank Shot Guru Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Birthday Bash Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Black Viper Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Break Shot Guru Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Brute Silverback Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Cactus Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Caliburn Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Carbon Fiber Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Classic Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Cosmic Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Cthulhu Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Denial Shot Guru Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Dragon Fist Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Dragon Orb Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Dynasty Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Emerald Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Excalibur Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Force Commander Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Gamechanger Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Gargoyle Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Gold Demon Blade Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Golden Ace Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Grey Wolf Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Gungnir Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Hercules Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Hidden Ninja Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "High Rollers Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "High-Speed Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Jupiter Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "King Arthur's Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Kingpin Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Kiss Shot Guru Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Laser Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Lucky 8 Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Majestic Red Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Master Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Mastermind Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Medi Shot Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Mind-Bending Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Monarch Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Ninja Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Ninjato Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Olympus Tournament Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Opti Shot Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Oxy Tank Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Pharaoh Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Plasma Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Platinum Viper Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Polyphemus Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Poseidon Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Poseidon's Pride Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Power Break Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Pro Brass Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Pro Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Ravenheart Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Reign Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Royal Crown Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Royal Jewel Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Royal Scepter Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Ruby Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Sage Strike Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Samurai Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Sapphire Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Serpent Strike Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Shaman Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Shark Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Silver Streak Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Snake Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Sniper Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Sonic Boom Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Space Colony Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Spin Wizard Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Standard Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Starbound Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Starview Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Steampunk Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Steel Claw Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Striker",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Strong Man Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Surf Master Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Survivalist Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "T-Rex Triumph Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Test Tube Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "The Athlete Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "The Deputy Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Thor Hammer Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Tidal Serpent Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Time Master Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Tracker Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Trickster Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Trident Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Twisted Breaker Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "UFO Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Vengeful Treant Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Victory Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Viking Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Vintage Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Vulcan Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Walnut Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Warlock Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Wingman Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Zebra Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    },
+    {
+      "name": "Zero Gravity Cue",
+      "force": null,
+      "aim": null,
+      "spin": null,
+      "time": null,
+      "level": null,
+      "stats_verified": false
+    }
+  ]
+}
